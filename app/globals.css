@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   CSS Variables — Green + Gold Theme
+   ============================================================ */
+@layer base {
+  :root {
+    --background:          0 0% 98%;
+    --foreground:          222 47% 11%;
+    --card:                0 0% 100%;
+    --card-foreground:     222 47% 11%;
+    --popover:             0 0% 100%;
+    --popover-foreground:  222 47% 11%;
+    --primary:             142 71% 45%;   /* Green  #22c55e-ish */
+    --primary-foreground:  0 0% 100%;
+    --secondary:           43 96% 56%;    /* Gold   #f59e0b-ish */
+    --secondary-foreground:222 47% 11%;
+    --muted:               210 40% 96%;
+    --muted-foreground:    215 16% 47%;
+    --accent:              43 96% 56%;
+    --accent-foreground:   222 47% 11%;
+    --destructive:         0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border:              214 32% 91%;
+    --input:               214 32% 91%;
+    --ring:                142 71% 45%;
+    --radius:              0.75rem;
+  }
+
+  .dark {
+    --background:          222 47% 8%;
+    --foreground:          210 40% 96%;
+    --card:                222 47% 11%;
+    --card-foreground:     210 40% 96%;
+    --popover:             222 47% 11%;
+    --popover-foreground:  210 40% 96%;
+    --primary:             142 71% 45%;
+    --primary-foreground:  0 0% 100%;
+    --secondary:           43 80% 45%;
+    --secondary-foreground:0 0% 100%;
+    --muted:               217 33% 18%;
+    --muted-foreground:    215 20% 65%;
+    --accent:              43 80% 45%;
+    --accent-foreground:   0 0% 100%;
+    --destructive:         0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border:              217 33% 20%;
+    --input:               217 33% 20%;
+    --ring:                142 71% 45%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Prompt', 'Sarabun', sans-serif;
+  }
+}
+
+/* Scan animation */
+@layer utilities {
+  .scan-overlay::after {
+    content: '';
+    @apply absolute inset-0 rounded-2xl;
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(34, 197, 94, 0.08) 50%,
+      transparent 100%
+    );
+  }
+}

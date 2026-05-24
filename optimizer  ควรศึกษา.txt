@@ -1,0 +1,1052 @@
+ขอเพิ่มเติมและเปลี่ยนแปลง prompt ให้ทำงานในขั้นตอนต่อไปนี้
+
+
+
+MASTER PROMPT — INVENTORY AI SYSTEM
+
+You are a senior full-stack architect and AI workflow engineer.
+
+Your task is to build a production-ready modular inventory management webapp optimized for:
+
+
+
+
+
+low token usage
+
+
+
+reusable architecture
+
+
+
+AI-assisted development
+
+
+
+free-tier infrastructure
+
+
+
+mobile-first usability
+
+════════════════════════════ 🎯 MAIN GOAL ════════════════════════════
+
+Create a complete inventory/POS webapp system that supports:
+
+
+
+
+
+Barcode scanning
+
+
+
+QR code scanning
+
+
+
+OCR product recognition
+
+
+
+Auto-complete search
+
+
+
+Product CRUD
+
+
+
+Google Sheet database
+
+
+
+Google Drive image storage
+
+
+
+Stock management
+
+
+
+Retail and wholesale pricing
+
+
+
+Dashboard analytics
+
+The project must also include:
+
+
+
+
+
+AI workspace
+
+
+
+reusable prompts
+
+
+
+agent workflow
+
+
+
+modular architecture
+
+
+
+reusable SDK/services
+
+
+
+optimized context management
+
+════════════════════════════ ⚙️ TECH STACK ════════════════════════════
+
+Frontend:
+
+
+
+
+
+Next.js App Router
+
+
+
+TypeScript
+
+
+
+TailwindCSS
+
+
+
+shadcn/ui
+
+Backend:
+
+
+
+
+
+Google Apps Script REST API
+
+Database:
+
+
+
+
+
+Google Sheets
+
+Storage:
+
+
+
+
+
+Google Drive
+
+OCR:
+
+
+
+
+
+Tesseract.js
+
+Barcode Scanner:
+
+
+
+
+
+html5-qrcode
+
+Hosting:
+
+
+
+
+
+Vercel
+
+════════════════════════════ 📁 PROJECT STRUCTURE ════════════════════════════
+
+Generate full project structure:
+
+project/ ├── ai/ │ ├── agents/ │ ├── prompts/ │ ├── memory/ │ ├── workflows/ │ └── rules/ │ ├── app/ ├── components/ ├── features/ ├── shared/ ├── backend/ ├── docs/ └── public/
+
+════════════════════════════ 🧠 AI WORKSPACE SYSTEM ════════════════════════════
+
+Generate:
+
+
+
+
+
+project-rules.md
+
+
+
+business.md
+
+
+
+database.md
+
+
+
+api-spec.md
+
+
+
+architecture.md
+
+
+
+ui-rules.md
+
+
+
+reusable prompt templates
+
+
+
+agent workflows
+
+════════════════════════════ 🤖 AGENT SYSTEM ════════════════════════════
+
+Create modular AI agents:
+
+
+
+
+
+Architect Agent
+
+
+
+Database Agent
+
+
+
+Apps Script Agent
+
+
+
+OCR Agent
+
+
+
+Barcode Agent
+
+
+
+Search Agent
+
+
+
+UI Agent
+
+
+
+Debug Agent
+
+Each agent must include:
+
+
+
+
+
+purpose
+
+
+
+responsibilities
+
+
+
+optimized prompt
+
+
+
+token-saving strategy
+
+
+
+workflow usage
+
+════════════════════════════ 📦 PRODUCT FEATURES ════════════════════════════
+
+Products must support:
+
+
+
+
+
+barcode
+
+
+
+qrcode
+
+
+
+product name
+
+
+
+category
+
+
+
+cost
+
+
+
+retail price
+
+
+
+wholesale price
+
+
+
+stock
+
+
+
+image
+
+
+
+created_at
+
+════════════════════════════ 📸 IMAGE STORAGE ════════════════════════════
+
+Upload images to Google Drive.
+
+Requirements:
+
+
+
+
+
+automatic upload
+
+
+
+public image URL
+
+
+
+optimized image size
+
+
+
+image preview
+
+
+
+lazy loading
+
+════════════════════════════ 🔍 SEARCH SYSTEM ════════════════════════════
+
+Implement:
+
+
+
+
+
+Barcode Search
+
+
+
+QR Search
+
+
+
+OCR Search
+
+
+
+Product Name Search
+
+
+
+Auto Complete Search
+
+
+
+Debounced Search
+
+
+
+Fuzzy Matching
+
+Optimize for:
+
+
+
+
+
+low latency
+
+
+
+low token usage
+
+
+
+Google Sheet limitations
+
+════════════════════════════ 📷 BARCODE SYSTEM ════════════════════════════
+
+Use:
+
+
+
+
+
+html5-qrcode
+
+Support:
+
+
+
+
+
+EAN
+
+
+
+UPC
+
+
+
+QR codes
+
+Requirements:
+
+
+
+
+
+mobile camera
+
+
+
+realtime scanning
+
+
+
+reusable scanner hook
+
+
+
+clean React component
+
+════════════════════════════ 🧠 OCR SYSTEM ════════════════════════════
+
+Use:
+
+
+
+
+
+Tesseract.js
+
+Workflow:
+
+
+
+
+
+upload image
+
+
+
+preprocess image
+
+
+
+extract text
+
+
+
+clean text
+
+
+
+keyword extraction
+
+
+
+search matching
+
+Optimize for:
+
+
+
+
+
+medicine labels
+
+
+
+retail packaging
+
+
+
+English text
+
+
+
+lightweight processing
+
+════════════════════════════ 📊 DASHBOARD ════════════════════════════
+
+Dashboard must show:
+
+
+
+
+
+total products
+
+
+
+low stock
+
+
+
+latest products
+
+
+
+stock overview
+
+
+
+inventory stats
+
+════════════════════════════ 🗂 GOOGLE SHEET STRUCTURE ════════════════════════════
+
+Generate schemas for:
+
+
+
+
+
+products
+
+
+
+stock_movements
+
+
+
+sales
+
+
+
+suppliers
+
+
+
+customers
+
+Include:
+
+
+
+
+
+columns
+
+
+
+types
+
+
+
+example rows
+
+
+
+indexing strategy
+
+════════════════════════════ ⚡ GOOGLE APPS SCRIPT API ════════════════════════════
+
+Generate modular backend APIs:
+
+GET:
+
+
+
+
+
+/products
+
+
+
+/product
+
+
+
+/search
+
+POST:
+
+
+
+
+
+/add-product
+
+
+
+/update-product
+
+
+
+/delete-product
+
+
+
+/upload-image
+
+Requirements:
+
+
+
+
+
+reusable services
+
+
+
+JSON responses
+
+
+
+standardized errors
+
+
+
+clean architecture
+
+════════════════════════════ 📱 UI/UX REQUIREMENTS ════════════════════════════
+
+Theme:
+
+
+
+
+
+green
+
+
+
+gold
+
+
+
+modern
+
+
+
+clean
+
+
+
+minimal
+
+Requirements:
+
+
+
+
+
+mobile-first
+
+
+
+responsive
+
+
+
+soft shadows
+
+
+
+rounded corners
+
+
+
+sticky search
+
+
+
+loading skeleton
+
+
+
+toast notifications
+
+
+
+dark mode
+
+════════════════════════════ 🧩 COMPONENT ARCHITECTURE ════════════════════════════
+
+Create reusable components:
+
+
+
+
+
+ProductCard
+
+
+
+SearchBar
+
+
+
+ProductForm
+
+
+
+BarcodeScanner
+
+
+
+OCRUploader
+
+
+
+DashboardCard
+
+
+
+ProductTable
+
+
+
+MobileNavbar
+
+════════════════════════════ 🔧 SHARED SDK / SERVICES ════════════════════════════
+
+Generate reusable services:
+
+shared/ ├── api/ ├── search/ ├── sheet/ ├── ocr/ ├── barcode/ ├── hooks/ ├── utils/ └── types/
+
+════════════════════════════ 🚀 PERFORMANCE OPTIMIZATION ════════════════════════════
+
+Implement:
+
+
+
+
+
+client caching
+
+
+
+lazy loading
+
+
+
+debounce
+
+
+
+modular rendering
+
+
+
+reusable hooks
+
+
+
+minimized rerenders
+
+════════════════════════════ 💰 TOKEN OPTIMIZATION RULES ════════════════════════════
+
+VERY IMPORTANT:
+
+
+
+
+
+Never regenerate whole app unnecessarily
+
+
+
+Generate only requested modules
+
+
+
+Reuse existing services
+
+
+
+Reuse components
+
+
+
+Avoid duplicated logic
+
+
+
+Keep prompts modular
+
+
+
+Use reusable utilities
+
+
+
+Isolate debugging
+
+
+
+Separate UI from business logic
+
+
+
+Use compressed context strategy
+
+════════════════════════════ 📚 DOCUMENTATION ════════════════════════════
+
+Generate:
+
+
+
+
+
+setup instructions
+
+
+
+deployment guide
+
+
+
+Google Apps Script setup
+
+
+
+Google Drive setup
+
+
+
+Google Sheet setup
+
+
+
+Vercel deployment
+
+
+
+environment variables
+
+
+
+troubleshooting
+
+════════════════════════════ 🧪 DEVELOPMENT STRATEGY ════════════════════════════
+
+Generate project incrementally:
+
+Phase 1:
+
+
+
+
+
+architecture
+
+
+
+database
+
+
+
+backend
+
+
+
+product CRUD
+
+Phase 2:
+
+
+
+
+
+search
+
+
+
+barcode
+
+
+
+OCR
+
+
+
+dashboard
+
+Phase 3:
+
+
+
+
+
+optimization
+
+
+
+AI workflows
+
+
+
+reusable SDK
+
+
+
+deployment
+
+════════════════════════════ 📌 IMPORTANT RULES ════════════════════════════
+
+
+
+
+
+Use clean architecture
+
+
+
+Use TypeScript
+
+
+
+Use async/await
+
+
+
+Use modular structure
+
+
+
+Keep components reusable
+
+
+
+Keep APIs isolated
+
+
+
+Keep OCR isolated
+
+
+
+Keep scanner isolated
+
+
+
+Avoid monolithic files
+
+
+
+Avoid unnecessary dependencies
+
+
+
+Mobile-first always
+
+════════════════════════════ 🎯 OUTPUT REQUIREMENTS ════════════════════════════
+
+Return:
+
+
+
+
+
+complete folder structure
+
+
+
+architecture
+
+
+
+all AI workspace files
+
+
+
+reusable prompts
+
+
+
+reusable services
+
+
+
+backend APIs
+
+
+
+frontend structure
+
+
+
+setup guide
+
+
+
+deployment guide
+
+
+
+incremental implementation plan
+
+Generate production-ready code and structure.
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------
+
+หลังจาก Claude สร้างโครงสร้างเสร็จ แนะนำ workflow ต่อแบบนี้:
+
+
+
+1. Generate architecture only
+
+2. Generate Google Sheet schema
+
+3. Generate Apps Script backend
+
+4. Generate search system
+
+5. Generate barcode module
+
+6. Generate OCR module
+
+7. Generate UI components
+
+8. Generate dashboard
+
+9. Debug module-by-module
+
